@@ -10,9 +10,14 @@
 
 ---
 
+## 🌐 Live URL & Deployment
+- **Live Application:** [https://haemo-link-sable.vercel.app/](https://haemo-link-sable.vercel.app/)
+
+---
+
 ## 🏗️ Architecture
 - **Backend:** Spring Boot 3 + H2 (in-memory) / PostgreSQL + JDBC
-- **Frontend:** React + Vite
+- **Frontend:** React + Vite app in `haemolink-frontend/`
 - **AI Integration:** Anthropic Claude via secure backend proxy (`POST /api/ai/chat`)
 
 ---
